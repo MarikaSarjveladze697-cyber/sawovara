@@ -1,0 +1,269 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background-color: skyblue;
+  color: darkslategray;
+  line-height: 1.65;
+}
+
+.container {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 24px 16px 56px;
+}
+
+.header {
+  background-color: ivory;
+  border-bottom: 3px solid gold;
+  padding: 14px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.header .nav__list {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.header .nav__list a {
+  color: darkslategray;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+.header .nav__list a:hover {
+  background-color: gold;
+  color: black;
+}
+
+.hero {
+  text-align: center;
+  padding: 34px 14px 20px;
+}
+.hero__title {
+  color: crimson;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+.hero__subtitle {
+  background-color: ivory;
+  border: 2px solid peachpuff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  max-width: 720px;
+  margin: 0 auto 22px;
+  font-size: 15px;
+}
+.hero__image {
+  width: 100%;
+  max-width: 360px;
+  height: 200px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid ivory;
+}
+
+.section {
+  margin-top: 40px;
+}
+.section__title {
+  text-align: center;
+  color: royalblue;
+  font-size: 23px;
+  margin-bottom: 16px;
+}
+
+.card {
+  background-color: ivory;
+  padding: 22px;
+  border: 2px solid peachpuff;
+  border-radius: 12px;
+}
+.card--text {
+  background-color: cornsilk;
+  border-color: gold;
+}
+.card--evidence {
+  background-color: ivory;
+  border-color: palegreen;
+}
+
+.suspects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.suspect-card {
+  text-align: center;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.suspect-card:hover {
+  transform: translateY(-4px);
+  border-color: royalblue;
+}
+.suspect-card__img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border: 3px solid gold;
+  margin-bottom: 10px;
+}
+.suspect-card__name {
+  color: crimson;
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+.suspect-card__role {
+  color: dimgray;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+.suspect-card__info {
+  list-style: disc;
+  text-align: left;
+  padding-left: 20px;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+.suspect-card__info li {
+  margin-bottom: 5px;
+}
+.suspect-card__quote {
+  background-color: cornsilk;
+  border-left: 4px solid coral;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-style: italic;
+  font-size: 13px;
+  text-align: left;
+}
+
+.evidence-list {
+  padding-left: 22px;
+}
+.evidence-list li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.evidence-list li:last-child {
+  margin-bottom: 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background-color: ivory;
+  border: 2px solid lightgray;
+  border-radius: 12px;
+}
+
+.timeline-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.timeline-table thead {
+  background-color: gold;
+  color: black;
+}
+.timeline-table thead th {
+  padding: 12px 14px;
+  text-align: left;
+}
+.timeline-table tbody tr {
+  border-bottom: 1px solid lightgray;
+}
+.timeline-table tbody tr:hover {
+  background-color: palegreen;
+}
+.timeline-table tbody tr td {
+  padding: 11px 14px;
+}
+
+.answer-form {
+  background-color: cornsilk;
+  border-color: peachpuff;
+}
+.answer-form .form-group {
+  margin-bottom: 16px;
+}
+.answer-form .form-group label,
+.answer-form .form-group .form-label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.answer-form .form-group input[type=text],
+.answer-form .form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid lightgray;
+  border-radius: 8px;
+  background-color: white;
+  color: darkslategray;
+  font-family: inherit;
+  font-size: 14px;
+}
+.answer-form .form-group input[type=text]:focus,
+.answer-form .form-group textarea:focus {
+  outline: none;
+  border-color: royalblue;
+}
+.answer-form .radio-list {
+  list-style: none;
+}
+.answer-form .radio-list li {
+  margin-bottom: 8px;
+}
+.answer-form .radio-list li label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: coral;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.btn-submit:hover {
+  background-color: crimson;
+}
+
+.footer {
+  background-color: ivory;
+  border-top: 3px solid palegreen;
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+  color: dimgray;
+}/*# sourceMappingURL=style.css.map */
